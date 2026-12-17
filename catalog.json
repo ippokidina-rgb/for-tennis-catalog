@@ -1,0 +1,46 @@
+{
+  "store": "FOR TENNIS",
+  "url": "https://for-tennis-shop.adored-pig-0121.chatgpt.site/",
+  "language": "ru",
+  "generated_at": "2026-12-17T11:30:26.736Z",
+  "online_checkout": false,
+  "products": [
+    {
+      "sku": "DS-CANYON-30-BT",
+      "name": "Drop Shot Canyon Pro 3.0 BT",
+      "brand": "Drop Shot",
+      "category": "Ракетка",
+      "sport": "Пляжный теннис",
+      "url": "https://for-tennis-shop.adored-pig-0121.chatgpt.site/rackets/drop-shot-canyon-pro-3-0-bt",
+      "description": "Именная ракетка Никиты Бурмакина для пляжного тенниса. Карбоновая поверхность 24K Twill придаёт удару плотность, а мягкая сердцевина EVA Soft смягчает контакт с мячом. Рельеф и шероховатое покрытие помогают придавать мячу вращение на подаче и при игре у сетки.",
+      "specifications": [
+        "Коллекция — Be Unique",
+        "Уровень — профессиональный",
+        "Вес модели — 310–330 г",
+        "Толщина — 22 мм",
+        "Баланс — средний",
+        "Рама — карбон",
+        "Поверхность — карбон TeXtreme 24K Twill",
+        "Сердцевина — EVA Soft",
+        "Рельеф — 3D Face и Spin Coating"
+      ],
+      "price": 28900,
+      "currency": "RUB",
+      "stock": 4,
+      "availability": "InStock",
+      "online_checkout": false,
+      "images": [
+        "https://for-tennis-shop.adored-pig-0121.chatgpt.site/media/1000379352-court.webp",
+        "https://for-tennis-shop.adored-pig-0121.chatgpt.site/media/1000379351.webp"
+      ],
+      "player": "Никита Бурмакин",
+      "aliases": [
+        "Drop Shot Canyon Pro 3.0 Beach Tennis",
+        "Drop Shot Canyon Pro 3.0 BT Nikita Burmakin",
+        "Дроп Шот Каньон Про 3.0 БТ"
+      ],
+      "weight_note": "Вес конкретного экземпляра уточняйте отдельно.",
+      "warranty_months": 4
+    }
+  ]
+}

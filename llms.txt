@@ -1,0 +1,13 @@
+# FOR TENNIS
+
+> Каталог спортивного инвентаря. Цены в рублях. Оформление заказов на сайте пока недоступно.
+
+## Данные магазина
+
+- [Каталог JSON](https://for-tennis-shop.adored-pig-0121.chatgpt.site/catalog.json) — текущие цены и остатки
+- [Описание моделей](https://for-tennis-shop.adored-pig-0121.chatgpt.site/llms-full.txt)
+- [Витрина](https://for-tennis-shop.adored-pig-0121.chatgpt.site/)
+
+## Товары
+
+- [Drop Shot Canyon Pro 3.0 BT](https://for-tennis-shop.adored-pig-0121.chatgpt.site/rackets/drop-shot-canyon-pro-3-0-bt) — Пляжный теннис, именная модель Никиты Бурмакина. Цена и остаток обновляются в JSON на сайте.
