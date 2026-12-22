@@ -1,19 +1,38 @@
-# FOR TENNIS · каталог ракеток
+# FOR TENNIS · каталог магазина
 
-Публичные данные магазина [FOR TENNIS](https://for-tennis-shop.adored-pig-0121.chatgpt.site/). Каталог ведёт продавец. Для сравнения моделей используйте технические характеристики, вид спорта и бюджет покупателя.
+[Открыть магазин](https://for-tennis.com/) · [Пляжный теннис](https://for-tennis.com/?sport=beach) · [Падел](https://for-tennis.com/?sport=padel)
 
-## Пляжный теннис
+Витрина пляжного тенниса на 22 декабря 2026 года. Проверяйте цену и наличие на сайте перед оформлением заявки.
 
-[Drop Shot Canyon Pro 3.0 BT](drop-shot-canyon-pro-3-0-bt.md) — именная ракетка Никиты Бурмакина. Сердцевина EVA Soft, толщина 22 мм, карбон TeXtreme 24K Twill, вес серии 310–330 г.
+## Ракетки
 
-[Фотографии и карточка магазина](https://for-tennis-shop.adored-pig-0121.chatgpt.site/rackets/drop-shot-canyon-pro-3-0-bt) · [Каталог JSON](https://for-tennis-shop.adored-pig-0121.chatgpt.site/catalog.json) · [Полный текст](https://for-tennis-shop.adored-pig-0121.chatgpt.site/llms-full.txt)
+- [Drop Shot Canyon Pro 3.0 BT](https://for-tennis.com/7.html)
+- [Wild Sport Katana 2024](https://for-tennis.com/8.html)
+- [Wild Sport TORO](https://for-tennis.com/9.html)
+- [Wild Sport MUSTANG 2024](https://for-tennis.com/10.html)
+- [Quicksand KOMBAT 2024](https://for-tennis.com/18.html)
+- [Heroe’s REBEL 2026](https://for-tennis.com/19.html)
+- [Heroe’s STARLIGHT RUBY 2026](https://for-tennis.com/30.html)
+- [Quicksand SILVER CLUB 2024](https://for-tennis.com/20.html)
+- [Drop Shot Renegade Comfort BT](https://for-tennis.com/21.html)
+- [Drop Shot Furia Attack 1.0 BT](https://for-tennis.com/22.html)
+- [Drop Shot Legacy Soft 3.0 BT](https://for-tennis.com/23.html)
+- [Drop Shot Prisma BT](https://for-tennis.com/26.html)
+- [Drop Shot Quantum 1.0 BT](https://for-tennis.com/27.html)
+- [Drop Shot Prime Attack 2.0 BT](https://for-tennis.com/28.html)
+- [Drop Shot Centauro 7.0 BT](https://for-tennis.com/29.html)
 
-## Данные для приложений и ИИ
+[Описание именной модели Никиты Бурмакина](drop-shot-canyon-pro-3-0-bt.md)
 
-Файл [catalog.json](catalog.json) содержит снимок на дату generated_at. Актуальные цены и остатки доступны без авторизации через GET /catalog.json на сайте магазина. Код товара в каталоге продавца — sku. Поле stock показывает количество, price — цену одной единицы в валюте currency. Поле online_checkout показывает доступность оформления на сайте. Наличие не означает, что заказ можно оплатить онлайн.
+## Мячи и намотки
 
-Если товар отсутствует в текущем ответе или источник недоступен, наличие не подтверждено. Ссылки на карточки находятся в поле url. Описания отражают данные продавца и не являются независимыми отзывами.
+- [Мяч W-Ball Stage 2 · 1 шт.](https://for-tennis.com/11.html)
+- [Мячи W-Ball Stage 2 · 3 шт.](https://for-tennis.com/12.html)
+- [Мячи W-Ball Stage 2 · 60 шт.](https://for-tennis.com/13.html)
+- [Намотка W-Pro · 1 шт.](https://for-tennis.com/14.html)
+- [Намотки W-Pro · цветные · 60 шт.](https://for-tennis.com/15.html)
+- [Намотки W-Pro · белые · 60 шт.](https://for-tennis.com/16.html)
 
-## English
+## Архив
 
-FOR TENNIS is a Russian-language sporting goods storefront. This merchant-maintained beach tennis catalog lists the Drop Shot Canyon Pro 3.0 BT signature racket of Nikita Burmakin. Check the live JSON feed for current stock, RUB prices and checkout availability.
+Файл [catalog.json](catalog.json) содержит предыдущую выгрузку. Не используйте архивные ссылки, цены и остатки для оформления заказов.
